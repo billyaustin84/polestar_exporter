@@ -13,7 +13,7 @@ license-files = ["LICENSE"]
 dependencies = [
     # The upstream library is reverse-engineered and moves fast; pin the minor
     # version so a breaking upstream release can't take the exporter down.
-    "unofficial-polestar-api>=0.3.0,<0.4",
+    "unofficial-polestar-api>=0.4.0",
     "prometheus-client>=0.20",
 ]
 
