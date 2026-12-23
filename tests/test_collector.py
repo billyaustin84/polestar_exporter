@@ -2,15 +2,6 @@
 
 from __future__ import annotations
 
-from polestar_api.exceptions import ApiError
-from polestar_api.models.availability import AvailabilityStatus, UnavailableReason, UsageMode
-from polestar_api.models.battery import ChargerConnectionStatus, ChargingStatus, ChargingType
-from polestar_api.models.exterior import CentralLockStatus, LockStatus
-from polestar_api.models.health import ExteriorLightWarning, ServiceWarning, TyrePressureWarning
-
-from polestar_exporter.collector import VehicleCollector
-from polestar_exporter.config import Config
-
 from conftest import (
     DATA_TS,
     VIN,
@@ -21,6 +12,26 @@ from conftest import (
     sample_exterior,
     sample_health,
 )
+from polestar_api.exceptions import ApiError
+from polestar_api.models.availability import (
+    AvailabilityStatus,
+    UnavailableReason,
+    UsageMode,
+)
+from polestar_api.models.battery import (
+    ChargerConnectionStatus,
+    ChargingStatus,
+    ChargingType,
+)
+from polestar_api.models.exterior import CentralLockStatus, LockStatus
+from polestar_api.models.health import (
+    ExteriorLightWarning,
+    ServiceWarning,
+    TyrePressureWarning,
+)
+
+from polestar_exporter.collector import VehicleCollector
+from polestar_exporter.config import Config
 
 
 def value(registry, name, **labels):
