@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install ruff
+      - run: pip install 'ruff>=0.17,<0.18'
       - run: ruff check polestar_exporter tests
 
   test:

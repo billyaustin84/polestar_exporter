@@ -13,7 +13,8 @@ license-files = ["LICENSE"]
 dependencies = [
     # The upstream library is reverse-engineered and moves fast; pin the minor
     # version so a breaking upstream release can't take the exporter down.
-    "unofficial-polestar-api>=0.3.0,<0.4",
+    # 0.3.3 is the first release that supports Polestar's Keycloak login page.
+    "unofficial-polestar-api>=0.3.3,<0.4",
     "prometheus-client>=0.20",
 ]
 

@@ -5,12 +5,11 @@ from __future__ import annotations
 import asyncio
 import urllib.request
 
+from conftest import VIN, FakeVehicle, full_responses
 from prometheus_client import CollectorRegistry
 
 import polestar_exporter.main as main_module
 from polestar_exporter.config import Config
-
-from conftest import VIN, FakeVehicle, full_responses
 
 
 class FakePolestarApi:
